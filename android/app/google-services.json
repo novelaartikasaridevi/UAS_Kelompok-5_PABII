@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "414329253117",
+    "project_id": "prjpab2-si61-2327240110",
+    "storage_bucket": "prjpab2-si61-2327240110.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414329253117:android:c52807df1ea4032980a294",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_fasum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP_9JgsH8dOnTTnEPRkpeVJL4R6xzft-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414329253117:android:a271c6db4e14d96680a294",
+        "android_client_info": {
+          "package_name": "com.example.restaurant_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP_9JgsH8dOnTTnEPRkpeVJL4R6xzft-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
